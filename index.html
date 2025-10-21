@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuacid - Thức ăn chăn nuôi</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico">
+</head>
+<body>
+
+<header>
+<div class="logo"><h1>Nuacid</h1></div>
+<nav>
+<a href="#about">Giới thiệu</a>
+<a href="#products">Sản phẩm</a>
+<div class="dropdown">
+<a href="#more">Ngôn ngữ &#9662;</a>
+<div class="dropdown-content">
+<select id="languageSelect">
+<option value="vi">Tiếng Việt</option>
+<option value="en">English</option>
+<option value="cn">中文</option>
+</select>
+</div>
+</div>
+<a href="#contact">Liên hệ</a>
+</nav>
+</header>
+
+<!-- Banner Slider -->
+<div class="swiper banner-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide"><img src="images/banner1.jpg" alt=""><div class="banner-text"><h1 id="bannerTitle"></h1><p id="bannerDesc"></p></div></div>
+<div class="swiper-slide"><img src="images/banner2.jpg" alt=""><div class="banner-text"><h1 id="bannerTitle"></h1><p id="bannerDesc"></p></div></div>
+<div class="swiper-slide"><img src="images/banner3.jpg" alt=""><div class="banner-text"><h1 id="bannerTitle"></h1><p id="bannerDesc"></p></div></div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+
+<section id="about" class="fade-in">
+<h2 id="aboutTitle"></h2>
+<p id="aboutDesc"></p>
+</section>
+
+<section id="products" class="fade-in">
+<h2 id="productsTitle"></h2>
+<div class="swiper product-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide"><img src="images/product1.jpg" alt=""><h3>Thức ăn gà</h3></div>
+<div class="swiper-slide"><img src="images/product2.jpg" alt=""><h3>Thức ăn heo</h3></div>
+<div class="swiper-slide"><img src="images/product3.jpg" alt=""><h3>Thức ăn thủy sản</h3></div>
+<div class="swiper-slide"><img src="images/product4.jpg" alt=""><h3>Thức ăn bò</h3></div>
+</div>
+<div class="swiper-button-next"></div>
+<div class="swiper-button-prev"></div>
+</div>
+</section>
+
+<section id="contact" class="fade-in">
+<h2 id="contactTitle"></h2>
+<div class="contact-form">
+<form action="send_email.php" method="POST">
+<input type="text" name="name" placeholder="Họ tên" required>
+<input type="email" name="email" placeholder="Email" required>
+<textarea name="message" rows="5" placeholder="Nội dung" required></textarea>
+<button type="submit">Gửi</button>
+</form>
+</div>
+<p id="phone"></p>
+<p id="email"></p>
+<p id="address"></p>
+</section>
+
+<footer>
+<div class="info">© 2025 Nuacid. All rights reserved.</div>
+<div>Bản đồ: <a href="https://www.google.com/maps" target="_blank">Xem trên Google Maps</a></div>
+<div>Mạng xã hội: <a href="#">Facebook</a> | <a href="#">Youtube</a> | <a href="#">Zalo</a></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
